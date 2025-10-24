@@ -1,0 +1,113 @@
+.calculator-container {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #1e1b4b 0%, #020617 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.calculator {
+  width: 340px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 1.5rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 1.5rem;
+}
+
+.display {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 1rem;
+  padding: 1rem;
+  margin-bottom: 2rem;
+}
+
+.equation {
+  height: 1.5rem;
+  color: rgba(209, 213, 219, 1);
+  text-align: right;
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+  font-family: monospace;
+  overflow: hidden;
+}
+
+.result {
+  height: 3rem;
+  color: white;
+  text-align: right;
+  font-size: 2.25rem;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  overflow: hidden;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+.button {
+  position: relative;
+  height: 4rem;
+  border-radius: 1rem;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: white;
+  transition: all 0.2s ease-out;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+
+.button:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.button:active {
+  transform: scale(0.95);
+  opacity: 0.8;
+}
+
+.button.operator {
+  background: linear-gradient(to right, #f59e0b, #ea580c);
+  border: none;
+  box-shadow: 0 4px 6px -1px rgba(234, 88, 12, 0.3);
+}
+
+.button.operator:hover {
+  background: linear-gradient(to right, #d97706, #c2410c);
+}
+
+.button.equals {
+  grid-column: span 2;
+  background: linear-gradient(to right, #f59e0b, #ea580c);
+  border: none;
+  box-shadow: 0 4px 6px -1px rgba(234, 88, 12, 0.3);
+}
+
+.button.equals:hover {
+  background: linear-gradient(to right, #d97706, #c2410c);
+}
+
+.button.function {
+  color: #f59e0b;
+}
+
+.button:has(span):active {
+  transform: scale(0.95);
+}
+
+.calculator-name {
+  margin-top: 1.5rem;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+}
